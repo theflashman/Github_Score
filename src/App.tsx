@@ -121,12 +121,6 @@ export default function App() {
         {error && <Alert message={error} type="error" showIcon className="alert-wrapper" />}
         {repos.length > 0 && !loading && !error && (
           <>
-            <Row gutter={[16, 16]} className="chart-row">
-              <Col xs={24}>
-                <LanguageChart data={languageData} t={t.language} />
-              </Col>
-            </Row>
-
             {userInfo && (
               <>
                 <Row gutter={[16, 16]} className="user-info-row">
@@ -148,6 +142,12 @@ export default function App() {
                 </Row>
               </>
             )}
+
+            <Row gutter={[16, 16]} className="chart-row">
+              <Col xs={24}>
+                <LanguageChart data={languageData} t={t.language} />
+              </Col>
+            </Row>
 
             <Row gutter={[16, 16]} className="info-row">
               <Col xs={24} md={12}>
